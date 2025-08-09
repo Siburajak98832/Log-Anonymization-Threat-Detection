@@ -95,17 +95,6 @@ To get started with this project, clone the repository and install the necessary
 
 The script will analyze the log file (`sample.log` by default), detect suspicious activity, and generate CSV output and visualizations.
 
-## License
 
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/PriyanshuLathi/Log-Analysis-and-Security-Insights/blob/main/LICENSE) file for details.
 
-## Contact
 
-For questions or feedback:
-
-- LinkedIn: [Priyanshu Lathi](https://www.linkedin.com/in/priyanshu-lathi)
-- GitHub: [Priyanshu Lathi](https://github.com/PriyanshuLathi)
-
-## Authors
-
-- Priyanshu Lathi
