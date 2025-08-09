@@ -67,33 +67,7 @@ The script includes the following steps:
 
 To get started with this project, clone the repository and install the necessary dependencies listed in the `requirements.txt` file. Then, run the Python script (`log_analysis_script.py`).
 
-### Steps to run:
 
-1. **Clone the repository:**
-
-    ```bash
-    git clone https://github.com/PriyanshuLathi/Log-Analysis-and-Security-Insights
-    ```
-
-2. **Navigate to the project directory:**
-
-    ```bash
-    cd Log-Analysis-and-Security-Insights
-    ```
-
-3. **Install dependencies:**
-
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-4. **Run the script:**
-
-    ```bash
-    python log_analysis_script.py
-    ```
-
-The script will analyze the log file (`sample.log` by default), detect suspicious activity, and generate CSV output and visualizations.
 
 
 
